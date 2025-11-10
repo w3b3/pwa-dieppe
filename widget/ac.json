@@ -1,0 +1,61 @@
+{
+  "type": "AdaptiveCard",
+  "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+  "version": "1.0",
+  "body": [
+    {
+      "type": "Container",
+      "items": [
+        {
+          "type": "TextBlock",
+          "text": "${name}",
+          "weight": "bolder",
+          "size": "medium",
+          "wrap": true
+        },
+        {
+          "type": "ColumnSet",
+          "columns": [
+            {
+              "type": "Column",
+              "width": "stretch",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "Total Businesses",
+                  "wrap": true,
+                  "size": "small"
+                },
+                {
+                  "type": "TextBlock",
+                  "text": "${stats.totalBusinesses}",
+                  "weight": "bolder",
+                  "size": "extraLarge"
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "stretch",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "New This Week",
+                  "wrap": true,
+                  "size": "small"
+                },
+                {
+                  "type": "TextBlock",
+                  "text": "${stats.newThisWeek}",
+                  "weight": "bolder",
+                  "size": "extraLarge",
+                  "color": "good"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -4,12 +4,16 @@
   "description": "This is a Dieppe-focused business directory.",
   "main": "index.js",
   "scripts": {
+    "start": "http-server -p 8080 -c-1",
+    "dev": "http-server -p 8080 -c-1 -o",
+    "generate-icons": "node generate-icons.js",
+    "format": "prettier --write ."
   },
   "author": "Daniel Santos<ds@w-b.dev>",
   "license": "ISC",
-  "dependencies": {
-  },
   "devDependencies": {
-    "prettier": "^3.2.5"
+    "http-server": "^14.1.1",
+    "prettier": "^3.2.5",
+    "sharp": "^0.34.5"
   }
 }
